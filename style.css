@@ -26,7 +26,7 @@ body {
   color: var(--text);
   background: var(--bg);
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 /* Photos : pas de glisser-déposer ni de menu « Enregistrer » à l'appui long (iPhone) */
 img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 h1, h2, h3 {
@@ -93,7 +93,7 @@ a { color: inherit; }
 .hero {
   background:
     linear-gradient(90deg, rgba(10,10,12,.92) 0%, rgba(10,10,12,.75) 50%, rgba(10,10,12,.35) 100%),
-    url("assets/atelier-ponts.jpg") center 60% / cover;
+    url("assets/atelier-ponts.webp") center 60% / cover;
   color: #fff;
   padding: clamp(72px, 13vw, 150px) 0;
 }
