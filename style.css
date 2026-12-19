@@ -28,6 +28,71 @@
   src: url("assets/fonts/inter-variable.woff2") format("woff2");
 }
 
+/* Polices de remplacement ajustées : en attendant le chargement des vraies polices,
+   le navigateur utilise Arial / Arial Narrow redimensionnées pour occuper exactement
+   la même place. Le texte ne bouge donc pas quand les vraies polices arrivent. */
+@font-face {
+  font-family: "Barlow Condensed Fallback";
+  font-style: normal;
+  font-weight: 600 700;
+  src: local("Arial Narrow Bold"), local("ArialNarrow-Bold"), local("Liberation Sans Narrow Bold");
+  size-adjust: 83.71%;
+  ascent-override: 119.46%;
+  descent-override: 23.89%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Barlow Condensed Fallback";
+  font-style: italic;
+  font-weight: 800;
+  src: local("Arial Narrow Bold Italic"), local("ArialNarrow-BoldItalic"), local("Liberation Sans Narrow Bold Italic");
+  size-adjust: 82.76%;
+  ascent-override: 120.84%;
+  descent-override: 24.17%;
+  line-gap-override: 0%;
+}
+/* Si Arial Narrow est absente (Android) : Arial Bold, plus resserrée */
+@font-face {
+  font-family: "Barlow Condensed Fallback Wide";
+  font-style: normal;
+  font-weight: 600 700;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  size-adjust: 68.65%;
+  ascent-override: 145.67%;
+  descent-override: 29.13%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Barlow Condensed Fallback Wide";
+  font-style: italic;
+  font-weight: 800;
+  src: local("Arial Bold Italic"), local("Arial-BoldItalicMT"), local("Liberation Sans Bold Italic");
+  size-adjust: 68.65%;
+  ascent-override: 145.67%;
+  descent-override: 29.13%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  font-style: normal;
+  font-weight: 400 500;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  size-adjust: 106.76%;
+  ascent-override: 90.74%;
+  descent-override: 22.59%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  font-style: normal;
+  font-weight: 600;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  size-adjust: 101.76%;
+  ascent-override: 95.20%;
+  descent-override: 23.70%;
+  line-gap-override: 0%;
+}
+
 /* ===== Couleurs et réglages (modifiables ici) ===== */
 :root {
   --dark: #111214;
@@ -41,8 +106,8 @@
   --bg-alt: #f3f4f5;
   --border: #e2e4e7;
   --radius: 10px;
-  --font-title: "Barlow Condensed", "Arial Narrow", sans-serif;
-  --font-text: "Inter", system-ui, -apple-system, sans-serif;
+  --font-title: "Barlow Condensed", "Barlow Condensed Fallback", "Barlow Condensed Fallback Wide", sans-serif;
+  --font-text: "Inter", "Inter Fallback", sans-serif;
 }
 
 /* ===== Base ===== */
